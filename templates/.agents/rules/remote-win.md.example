@@ -1,0 +1,21 @@
+# Remote Windows Tuning Rules
+
+## Target Host
+- **SSH Command**: `ssh {{ALIAS}}` (passwordless ed25519 key auth)
+- **Host Address**: `{{TARGET_HOST}}`
+- **Login User**: `{{TARGET_USER}}` (Administrators group — elevated `High Mandatory Level` token)
+- **Remote Default Shell**: Windows PowerShell 5.1
+
+## Execution Principles
+- All hardware/CPU inspection, profiling (ETW/WPR, VTune, AMD uProf, `Get-Counter`), benchmarks, Windows OS tuning, and installed software configuration checks/edits **must** run on the remote host via `ssh {{ALIAS}} "..."`. Never execute target diagnostics or tuning commands locally on this workstation.
+- If a source repository is mounted over SMB (e.g., `Z:\`), use the share **only for editing files**. Always run compilation, benchmarks, and profiling on the target's native local disk path over SSH to avoid SMB latency and cache distortion.
+- The remote shell is **Windows PowerShell 5.1** (not PowerShell 7 or Bash): never use `&&` or `||` inside PowerShell commands — use `;` and check `$LASTEXITCODE` or `$?`.
+- Prefix commands that may emit non-ASCII/CJK output with `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8;` to prevent GBK mojibake.
+
+## Safety Guardrails
+1. **Back up before editing**: Copy any software config file to a timestamped `.bak` before modifying; export registry keys with `reg export` before changing them.
+2. **Protect connectivity**: Never stop, disable, uninstall, or misconfigure `sshd`, the Windows Firewall rule for TCP port 22, the primary network adapter settings for `{{TARGET_HOST}}`, or Remote Desktop (`TermService`).
+3. **Confirm high-risk changes**: Before editing the registry, disabling Windows services, changing boot parameters (`bcdedit`), or rebooting the machine, present the exact plan and rollback command and wait for explicit user confirmation.
+
+## Workspace Usage
+- Save pulled reports (`.csv`, logs, profiling summaries) and per-iteration tuning notes in this local workspace folder for easy before/after comparison.

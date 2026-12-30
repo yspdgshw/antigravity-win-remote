@@ -1,0 +1,10 @@
+# Add this block to your local ~/.ssh/config
+# Replace 192.168.1.50 and winadmin with your target Windows host IP and username.
+
+Host win-target
+    HostName 192.168.1.50
+    User winadmin
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 5

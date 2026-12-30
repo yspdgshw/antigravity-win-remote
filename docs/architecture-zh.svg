@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 980" width="1160" height="980" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#8B949E"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#58A6FF"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3FB950"/>
+    </marker>
+  </defs>
+
+  <!-- 哑光深色画布 (与 ProxiLock / 187-Proxy 统一风格) -->
+  <rect x="0.5" y="0.5" width="1159" height="979" rx="8" fill="#14161A" stroke="#2A2F3A" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="580" y="38" text-anchor="middle" font-size="16" font-weight="600" fill="#EAECEF">Antigravity 远程调优原生 Windows 架构链路图（本机 AI + 远端执行）</text>
+  <text x="580" y="60" text-anchor="middle" font-size="12.5" fill="#8B949E">对面免梯子 · 免 Remote SSH 服务端 · 零重型 IDE 进程污染被测 CPU</text>
+
+  <!-- ===== TOP LEFT: 本机工作站 ===== -->
+  <rect x="44" y="88" width="600" height="236" rx="4" fill="#181B21" stroke="#505868" stroke-width="1.3" stroke-dasharray="6,3"/>
+  <text x="64" y="112" font-size="12" font-weight="600" fill="#8B949E">本机工作站（有代理 / 可连外网）</text>
+
+  <rect x="68" y="128" width="552" height="82" rx="2" fill="#1F2229" stroke="#3B5B8C" stroke-width="1.2"/>
+  <text x="344" y="156" text-anchor="middle" font-size="14" font-weight="600" fill="#EAECEF">Antigravity IDE（打开本地调优工作区文件夹）</text>
+  <text x="344" y="179" text-anchor="middle" font-size="12" fill="#B6BFC9">Sidebar Agent · Chat · Tab · Diff — 100% 消耗本机 CPU 与内存</text>
+  <text x="344" y="198" text-anchor="middle" font-size="11.3" fill="#8B949E">无需点击 Remote SSH · 性能报告与对比记录保存在本机</text>
+
+  <line x1="344" y1="210" x2="344" y2="232" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <rect x="68" y="234" width="552" height="70" rx="2" fill="#1F2229" stroke="#6E5423" stroke-width="1.2"/>
+  <text x="344" y="260" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E3B341">.agents/rules/remote-win.md（自动加载规则）</text>
+  <text x="344" y="281" text-anchor="middle" font-size="11.8" fill="#B6BFC9">强制所有检测/调优走 ssh win-target · PowerShell 5.1 + UTF-8 · 改前必备份</text>
+
+  <!-- ===== TOP RIGHT: AI 网络平面 ===== -->
+  <rect x="708" y="88" width="408" height="236" rx="4" fill="#181B21" stroke="#3B5B8C" stroke-width="1.3" stroke-dasharray="6,3"/>
+  <text x="728" y="112" font-size="12" font-weight="600" fill="#79C0FF">AI 请求平面（100% 留在本机）</text>
+
+  <line x1="620" y1="169" x2="730" y2="169" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <rect x="634" y="143" width="84" height="20" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="676" y="157" text-anchor="middle" font-size="11" fill="#79C0FF">HTTPS API</text>
+
+  <rect x="732" y="128" width="360" height="72" rx="2" fill="#1F2229" stroke="#3B5B8C" stroke-width="1.2"/>
+  <text x="912" y="156" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">本机代理（Clash / V2Ray / 直连）</text>
+  <text x="912" y="179" text-anchor="middle" font-size="11.8" fill="#B6BFC9">直接复用本机已有外网通道，对面零配置</text>
+
+  <line x1="912" y1="200" x2="912" y2="232" stroke="#58A6FF" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+
+  <rect x="732" y="234" width="360" height="70" rx="2" fill="#1E2530" stroke="#3B5B8C" stroke-width="1.2"/>
+  <text x="912" y="261" text-anchor="middle" font-size="13.5" font-weight="600" fill="#79C0FF">Google Antigravity AI API</text>
+  <text x="912" y="283" text-anchor="middle" font-size="11.6" fill="#B6BFC9">对面主机零 AI 外网流量、零代理依赖</text>
+
+  <!-- ===== MIDDLE: 局域网传输桥 ===== -->
+  <line x1="290" y1="304" x2="290" y2="454" stroke="#58A6FF" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <rect x="116" y="346" width="348" height="72" rx="3" fill="#1A1D23" stroke="#3B5B8C" stroke-width="1.1"/>
+  <text x="290" y="370" text-anchor="middle" font-size="12.5" font-weight="600" fill="#79C0FF">免密 OpenSSH（TCP :22 · ed25519）</text>
+  <text x="290" y="390" text-anchor="middle" font-size="11.5" fill="#B6BFC9">BatchMode=yes · 管理员提权 Token（High Mandatory）</text>
+  <text x="290" y="408" text-anchor="middle" font-size="11" fill="#8B949E">承载所有命令、编译、压测与系统/软件配置修改</text>
+
+  <line x1="590" y1="304" x2="590" y2="454" stroke="#3FB950" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <rect x="488" y="352" width="248" height="60" rx="3" fill="#1A1D23" stroke="#2D5A36" stroke-width="1.1"/>
+  <text x="612" y="375" text-anchor="middle" font-size="12" font-weight="600" fill="#7EE787">可选 SMB 共享盘（Z:\）</text>
+  <text x="612" y="395" text-anchor="middle" font-size="11.1" fill="#B6BFC9">仅用于改源码 · 禁止在 SMB 上跑压测</text>
+
+  <rect x="760" y="348" width="332" height="68" rx="3" fill="#1A1D23" stroke="#2D5A36" stroke-width="1.1"/>
+  <text x="926" y="372" text-anchor="middle" font-size="12" font-weight="600" fill="#7EE787">调优数据闭环（SSH / SMB 回传）</text>
+  <text x="926" y="392" text-anchor="middle" font-size="11.2" fill="#B6BFC9">CSV 热点报告 · ETW 轨迹 · 日志 · 指标</text>
+  <text x="926" y="408" text-anchor="middle" font-size="10.9" fill="#8B949E">AI 分析瓶颈 → 生成下一轮调优方案</text>
+
+  <line x1="926" y1="456" x2="926" y2="418" stroke="#3FB950" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <path d="M 926 348 L 926 336 L 444 336 L 444 306" fill="none" stroke="#3FB950" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-green)"/>
+
+  <!-- ===== BOTTOM: 目标原生 Windows 主机 ===== -->
+  <rect x="44" y="456" width="1072" height="278" rx="4" fill="#181B21" stroke="#505868" stroke-width="1.3" stroke-dasharray="6,3"/>
+  <text x="64" y="482" font-size="12.5" font-weight="600" fill="#EAECEF">目标原生 Windows 主机（无梯子 / 纯内网 · 干净 CPU 环境 · 无需安装 Antigravity）</text>
+
+  <!-- Card 1: OpenSSH Server -->
+  <rect x="68" y="502" width="318" height="206" rx="2" fill="#1F2229" stroke="#3B5B8C" stroke-width="1.2"/>
+  <text x="227" y="532" text-anchor="middle" font-size="13.8" font-weight="600" fill="#79C0FF">1. Windows OpenSSH Server</text>
+  <line x1="88" y1="546" x2="366" y2="546" stroke="#2A2F3A" stroke-width="1"/>
+  <text x="88" y="572" font-size="11.8" fill="#B6BFC9">• 原生 sshd 服务（TCP :22）</text>
+  <text x="88" y="596" font-size="11.8" fill="#B6BFC9">• 管理员公钥：administrators_authorized_keys</text>
+  <text x="88" y="620" font-size="11.8" fill="#B6BFC9">• 严格 icacls（Administrators + SYSTEM）</text>
+  <text x="88" y="644" font-size="11.8" fill="#B6BFC9">• DefaultShell = Windows PowerShell 5.1</text>
+  <text x="88" y="668" font-size="11.5" fill="#8B949E">• 规则保护，禁止 Agent 改动 sshd 与 22 端口</text>
+  <text x="88" y="692" font-size="11.3" fill="#7EE787">✓ 已验证 High Mandatory Level 提权</text>
+
+  <line x1="386" y1="605" x2="419" y2="605" stroke="#8B949E" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Card 2: CPU 与性能调优 -->
+  <rect x="421" y="502" width="318" height="206" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="580" y="532" text-anchor="middle" font-size="13.8" font-weight="600" fill="#EAECEF">2. CPU 与性能调优</text>
+  <line x1="441" y1="546" x2="719" y2="546" stroke="#2A2F3A" stroke-width="1"/>
+  <text x="441" y="572" font-size="11.8" fill="#B6BFC9">• 远端本地 SSD 原生编译与压测</text>
+  <text x="441" y="596" font-size="11.8" fill="#B6BFC9">• Intel VTune CLI（hotspots → CSV）</text>
+  <text x="441" y="620" font-size="11.8" fill="#B6BFC9">• AMD uProf CLI（collect / report）</text>
+  <text x="441" y="644" font-size="11.8" fill="#B6BFC9">• Windows WPR/ETW + wpaexporter</text>
+  <text x="441" y="668" font-size="11.8" fill="#B6BFC9">• MSVC dumpbin /disasm 与向量化报告</text>
+  <text x="441" y="692" font-size="11.3" fill="#8B949E">.etl 拉回本机 WPA 查看，零干扰被测 CPU</text>
+
+  <line x1="739" y1="605" x2="772" y2="605" stroke="#8B949E" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Card 3: 系统与软件调优 -->
+  <rect x="774" y="502" width="318" height="206" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="933" y="532" text-anchor="middle" font-size="13.8" font-weight="600" fill="#EAECEF">3. 系统与软件调优</text>
+  <line x1="794" y1="546" x2="1072" y2="546" stroke="#2A2F3A" stroke-width="1"/>
+  <text x="794" y="572" font-size="11.8" fill="#B6BFC9">• powercfg（卓越性能 / 关闭 Core Parking）</text>
+  <text x="794" y="596" font-size="11.8" fill="#B6BFC9">• 进程优先级、CPU 亲和性与 NUMA 绑定</text>
+  <text x="794" y="620" font-size="11.8" fill="#B6BFC9">• 注册表调优（reg export 改前备份）</text>
+  <text x="794" y="644" font-size="11.8" fill="#B6BFC9">• 服务、计划任务、内存大页（Large Pages）</text>
+  <text x="794" y="668" font-size="11.8" fill="#B6BFC9">• 软件配置（.ini/.json/.xml）与日志排查</text>
+  <text x="794" y="692" font-size="11.3" fill="#E3B341">仅纯 GUI 界面 / BIOS 调优需配合 RDP</text>
+
+  <!-- ===== 安全约束栏 ===== -->
+  <rect x="44" y="758" width="1072" height="84" rx="4" fill="#1D1A14" stroke="#6E5423" stroke-width="1.2"/>
+  <text x="66" y="786" font-size="12.8" font-weight="600" fill="#E3B341">安全红线（由 .agents/rules/remote-win.md 强制约束）</text>
+  <text x="66" y="810" font-size="11.8" fill="#D4C7A8">1. 改前必备份：配置文件先存 .bak，注册表先 reg export   ·   2. 严禁动 sshd、防火墙 22 端口、网卡配置或远程桌面（TermService）</text>
+  <text x="66" y="830" font-size="11.8" fill="#D4C7A8">3. 高风险系统改动（改注册表、停系统服务、改 bcdedit 启动项、重启机器）前必须先列方案并经用户确认</text>
+
+  <!-- ===== 图例 ===== -->
+  <rect x="44" y="864" width="1072" height="82" rx="4" fill="#1A1D23" stroke="#2A2F3A" stroke-width="1"/>
+  <text x="66" y="891" font-size="12.5" font-weight="600" fill="#EAECEF">图例与设计说明</text>
+
+  <line x1="66" y1="916" x2="104" y2="916" stroke="#58A6FF" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <text x="114" y="920" font-size="11.8" fill="#B6BFC9">SSH 控制通道 / 本机 AI 外网 API</text>
+
+  <line x1="398" y1="916" x2="436" y2="916" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,3" marker-end="url(#arr-green)"/>
+  <text x="446" y="920" font-size="11.8" fill="#B6BFC9">可选 SMB 源码编辑 / 数据回传闭环</text>
+
+  <line x1="700" y1="916" x2="738" y2="916" stroke="#8B949E" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="748" y="920" font-size="11.8" fill="#B6BFC9">远端主机内部执行链路</text>
+
+  <text x="66" y="938" font-size="11.2" fill="#8B949E">为何不用 Remote SSH / ATP？Antigravity Remote SSH 仅支持 64 位 Linux（glibc 2.26+），ATP 插件依赖的 mgraftcp（ptrace）不支持原生 Windows。</text>
+</svg>

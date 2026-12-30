@@ -1,0 +1,15 @@
+# Local personalized workspace rules (keep templates tracked, ignore live copies)
+.agents/rules/remote-win.md
+
+# Backups, profiling traces, and pulled reports
+*.bak
+*.reg
+*.etl
+*.csv
+*.log
+reports/
+backups/
+
+# OS metadata
+.DS_Store
+Thumbs.db

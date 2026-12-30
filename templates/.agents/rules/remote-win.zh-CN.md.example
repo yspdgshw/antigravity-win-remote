@@ -1,0 +1,21 @@
+# 远端 Windows 调优规则
+
+## 目标主机信息
+- **SSH 连接命令**：`ssh {{ALIAS}}`（已配置 ed25519 免密登录）
+- **目标地址**：`{{TARGET_HOST}}`
+- **登录用户**：`{{TARGET_USER}}`（Administrators 组，已带 `High Mandatory Level` 管理员提权）
+- **远端默认 Shell**：Windows PowerShell 5.1
+
+## 执行原则
+- 所有硬件/CPU 检测、性能采样（ETW/WPR、VTune、AMD uProf、`Get-Counter` 等）、Benchmark、Windows 系统参数调优和已安装软件配置检查/修改，**必须**通过 `ssh {{ALIAS}} "..."` 在远端执行，禁止在本机执行。
+- 如果通过 SMB 共享盘（例如 `Z:\`）挂载了远端源码目录，共享盘**仅用于编辑代码**；编译、压测和性能采样必须在远端本地磁盘路径上通过 SSH 原生执行，避免 SMB 网络开销污染测试结果。
+- 远端为 **Windows PowerShell 5.1**（不是 PowerShell 7 或 Bash）：不要在 PowerShell 命令里使用 `&&` 或 `||`，改用 `;` 并检查 `$LASTEXITCODE` 或 `$?`。
+- 执行可能包含中文输出的命令时，在开头加上 `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8;` 避免 GBK 乱码。
+
+## 安全约束
+1. **改前必备份**：修改任何软件配置文件前先复制带时间戳的 `.bak` 备份；修改注册表前先用 `reg export` 导出备份。
+2. **保护连接通道**：严禁停用、卸载或破坏 `sshd`、Windows 防火墙 22 端口规则、导致 `{{TARGET_HOST}}` 断联的网卡配置，以及远程桌面（`TermService`）。
+3. **高风险先确认**：执行高风险系统改动（改注册表、停用系统服务、改启动项/`bcdedit`、重启机器）前，必须先列出具体方案与回滚方法，经用户确认后再执行。
+
+## 工作区使用
+- 拉回来的性能报告（`.csv`、日志、摘要）以及每轮调优记录，可以保存在本工作区目录中方便前后对比。
