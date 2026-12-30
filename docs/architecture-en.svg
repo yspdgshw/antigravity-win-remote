@@ -1,147 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 980" width="1160" height="980" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 1040" width="1140" height="1040" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#8B949E"/>
     </marker>
-    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#58A6FF"/>
-    </marker>
-    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3FB950"/>
-    </marker>
-    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D29922"/>
-    </marker>
   </defs>
 
-  <!-- Matte dark canvas (ProxiLock / 187-Proxy style) -->
-  <rect x="0.5" y="0.5" width="1159" height="979" rx="8" fill="#14161A" stroke="#2A2F3A" stroke-width="1"/>
+  <!-- Matte dark canvas (ProxiLock monochrome graphite palette) -->
+  <rect x="0.5" y="0.5" width="1139" height="1039" rx="8" fill="#14161A" stroke="#2A2F3A" stroke-width="1"/>
 
-  <!-- Header -->
-  <text x="580" y="38" text-anchor="middle" font-size="16" font-weight="600" fill="#EAECEF">Antigravity Win Remote Architecture (Local AI + Remote Execution)</text>
-  <text x="580" y="60" text-anchor="middle" font-size="12.5" fill="#8B949E">Zero proxy on target · Zero Remote SSH server · Zero IDE overhead polluting CPU benchmarks</text>
+  <!-- ===== TOP LEFT PIPELINE (cx = 365) ===== -->
+  <rect x="145" y="34" width="440" height="64" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="365" y="61" text-anchor="middle" font-size="14" font-weight="600" fill="#EAECEF">Local Antigravity IDE (Workspace Folder)</text>
+  <text x="365" y="83" text-anchor="middle" font-size="12" fill="#B6BFC9">Runs 100% locally · No Remote SSH · Zero target CPU noise</text>
+  <line x1="365" y1="98" x2="365" y2="128" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
 
-  <!-- ===== TOP LEFT: LOCAL WORKSTATION ZONE ===== -->
-  <rect x="44" y="88" width="600" height="236" rx="4" fill="#181B21" stroke="#505868" stroke-width="1.3" stroke-dasharray="6,3"/>
-  <text x="64" y="112" font-size="12" font-weight="600" fill="#8B949E">Local Workstation (Has Proxy / Internet Access)</text>
+  <rect x="115" y="130" width="500" height="76" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="365" y="159" text-anchor="middle" font-size="14" font-weight="600" fill="#EAECEF">Auto-Loaded Rules (.agents/rules/remote-win.md)</text>
+  <text x="365" y="182" text-anchor="middle" font-size="11.9" fill="#B6BFC9">Routes all ops to ssh win-target · PowerShell 5.1 + UTF-8</text>
+  <text x="365" y="198" text-anchor="middle" font-size="11.2" fill="#8B949E">Backup-first policy · Protects sshd / TCP :22 / NIC / RDP</text>
+  <line x1="365" y1="206" x2="365" y2="236" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
 
-  <rect x="68" y="128" width="552" height="82" rx="2" fill="#1F2229" stroke="#3B5B8C" stroke-width="1.2"/>
-  <text x="344" y="156" text-anchor="middle" font-size="14" font-weight="600" fill="#EAECEF">Antigravity IDE (Local Workspace Folder)</text>
-  <text x="344" y="179" text-anchor="middle" font-size="12" fill="#B6BFC9">Sidebar Agent · Chat · Tab · Visual Diffs — 100% local CPU &amp; RAM</text>
-  <text x="344" y="198" text-anchor="middle" font-size="11.3" fill="#8B949E">No Remote SSH button needed · Reports &amp; CSVs stored locally for comparison</text>
+  <rect x="95" y="238" width="540" height="76" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="365" y="267" text-anchor="middle" font-size="14" font-weight="600" fill="#EAECEF">Passwordless OpenSSH Client (~/.ssh/config)</text>
+  <text x="365" y="290" text-anchor="middle" font-size="11.9" fill="#B6BFC9">ed25519 · BatchMode=yes · LAN TCP :22 only</text>
+  <text x="365" y="306" text-anchor="middle" font-size="11.2" fill="#8B949E">Target Windows needs zero proxy and zero Internet access</text>
 
-  <line x1="344" y1="210" x2="344" y2="232" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+  <!-- ===== TOP RIGHT SIDECARS (cx = 875) ===== -->
+  <line x1="585" y1="66" x2="688" y2="66" stroke="#8B949E" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <rect x="600" y="54" width="74" height="22" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="637" y="69" text-anchor="middle" font-size="11.2" fill="#A6B0BD">HTTPS API</text>
 
-  <rect x="68" y="234" width="552" height="70" rx="2" fill="#1F2229" stroke="#6E5423" stroke-width="1.2"/>
-  <text x="344" y="260" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E3B341">.agents/rules/remote-win.md (Auto-Loaded)</text>
-  <text x="344" y="281" text-anchor="middle" font-size="11.8" fill="#B6BFC9">Routes all diagnostics &amp; tuning to ssh win-target · PS 5.1 + UTF-8 · Backup-first rules</text>
+  <rect x="690" y="34" width="370" height="76" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="875" y="61" text-anchor="middle" font-size="13.8" font-weight="600" fill="#EAECEF">Local Proxy → Antigravity AI API</text>
+  <text x="875" y="83" text-anchor="middle" font-size="11.9" fill="#B6BFC9">Clash / V2Ray / Direct on workstation</text>
+  <text x="875" y="100" text-anchor="middle" font-size="11.2" fill="#8B949E">All AI traffic stays 100% local</text>
 
-  <!-- ===== TOP RIGHT: CLOUD AI PLANE ===== -->
-  <rect x="708" y="88" width="408" height="236" rx="4" fill="#181B21" stroke="#3B5B8C" stroke-width="1.3" stroke-dasharray="6,3"/>
-  <text x="728" y="112" font-size="12" font-weight="600" fill="#79C0FF">AI Plane (Stays 100% on Local Machine)</text>
+  <rect x="690" y="148" width="370" height="76" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="875" y="176" text-anchor="middle" font-size="13.5" font-weight="600" fill="#C9D1D9">Optional SMB Share (Z:\)</text>
+  <text x="875" y="198" text-anchor="middle" font-size="11.8" fill="#8B949E">Source-code editing in local IDE only</text>
+  <text x="875" y="214" text-anchor="middle" font-size="11.2" fill="#8B949E">Never run builds or benchmarks over SMB</text>
 
-  <!-- Arrow from Antigravity IDE to Local Proxy -->
-  <line x1="620" y1="169" x2="730" y2="169" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arr-blue)"/>
-  <rect x="634" y="143" width="84" height="20" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
-  <text x="676" y="157" text-anchor="middle" font-size="11" fill="#79C0FF">HTTPS API</text>
+  <!-- ===== CONNECTORS INTO MAIN DIAMOND ===== -->
+  <path d="M 365 314 L 365 334 L 520 334 L 520 370" fill="none" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+  <path d="M 875 224 L 875 334 L 620 334 L 620 370" fill="none" stroke="#8B949E" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <rect x="815" y="268" width="120" height="24" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="875" y="284" text-anchor="middle" font-size="11.6" fill="#A6B0BD">Optional SMB</text>
 
-  <rect x="732" y="128" width="360" height="72" rx="2" fill="#1F2229" stroke="#3B5B8C" stroke-width="1.2"/>
-  <text x="912" y="156" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">Local Proxy (Clash / V2Ray / Direct)</text>
-  <text x="912" y="179" text-anchor="middle" font-size="11.8" fill="#B6BFC9">Reuses your workstation's existing egress</text>
+  <!-- ===== MAIN DECISION DIAMOND (cx=570, cy=438, rx=188, ry=92) ===== -->
+  <polygon points="570,346 758,438 570,530 382,438" fill="#1F2229" stroke="#464D5B" stroke-width="1.3"/>
+  <text x="570" y="422" text-anchor="middle" font-size="14" font-weight="600" fill="#EAECEF">Target Windows OpenSSH (sshd)</text>
+  <text x="570" y="445" text-anchor="middle" font-size="11.7" fill="#B6BFC9">administrators_authorized_keys (Strict ACL)</text>
+  <text x="570" y="466" text-anchor="middle" font-size="11.4" fill="#8B949E">PowerShell 5.1 · High Mandatory Level</text>
 
-  <line x1="912" y1="200" x2="912" y2="232" stroke="#58A6FF" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+  <!-- ===== 3 BRANCH CONNECTORS ===== -->
+  <path d="M 382 438 L 382 516 L 205 516 L 205 582" fill="none" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="131" y="536" width="148" height="24" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="205" y="552" text-anchor="middle" font-size="11.6" fill="#A6B0BD">CPU / Benchmark</text>
 
-  <rect x="732" y="234" width="360" height="70" rx="2" fill="#1E2530" stroke="#3B5B8C" stroke-width="1.2"/>
-  <text x="912" y="261" text-anchor="middle" font-size="13.5" font-weight="600" fill="#79C0FF">Google Antigravity AI API</text>
-  <text x="912" y="283" text-anchor="middle" font-size="11.6" fill="#B6BFC9">Zero AI traffic ever leaves from the target host</text>
+  <line x1="570" y1="530" x2="570" y2="582" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="498" y="542" width="144" height="24" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="570" y="558" text-anchor="middle" font-size="11.6" fill="#A6B0BD">Safety Pre-Check</text>
 
-  <!-- ===== MIDDLE: LAN TRANSPORT BRIDGE ===== -->
-  <!-- Primary SSH Channel -->
-  <line x1="290" y1="304" x2="290" y2="454" stroke="#58A6FF" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-  <rect x="116" y="346" width="348" height="72" rx="3" fill="#1A1D23" stroke="#3B5B8C" stroke-width="1.1"/>
-  <text x="290" y="370" text-anchor="middle" font-size="12.5" font-weight="600" fill="#79C0FF">Passwordless OpenSSH (TCP :22 · ed25519)</text>
-  <text x="290" y="390" text-anchor="middle" font-size="11.5" fill="#B6BFC9">BatchMode=yes · Elevated Admin Token (High Mandatory)</text>
-  <text x="290" y="408" text-anchor="middle" font-size="11" fill="#8B949E">All commands, builds, benchmarks &amp; config edits</text>
+  <path d="M 758 438 L 758 516 L 935 516 L 935 582" fill="none" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="861" y="536" width="148" height="24" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="935" y="552" text-anchor="middle" font-size="11.6" fill="#A6B0BD">OS / App Tuning</text>
 
-  <!-- Optional SMB Channel -->
-  <line x1="590" y1="304" x2="590" y2="454" stroke="#3FB950" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
-  <rect x="488" y="352" width="248" height="60" rx="3" fill="#1A1D23" stroke="#2D5A36" stroke-width="1.1"/>
-  <text x="612" y="375" text-anchor="middle" font-size="12" font-weight="600" fill="#7EE787">Optional SMB Share (Z:\)</text>
-  <text x="612" y="395" text-anchor="middle" font-size="11.1" fill="#B6BFC9">Source editing only · never bench over SMB</text>
+  <!-- ===== LEFT COLUMN: CPU & BENCHMARK (cx = 205) ===== -->
+  <rect x="57" y="584" width="296" height="76" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="205" y="613" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">Native Local-SSD Build &amp; Bench</text>
+  <text x="205" y="636" text-anchor="middle" font-size="11.8" fill="#B6BFC9">Zero SMB latency · Zero IDE noise</text>
+  <text x="205" y="652" text-anchor="middle" font-size="11.2" fill="#8B949E">Reproducible baseline &amp; delta runs</text>
 
-  <!-- Closed-Loop Feedback Path (Right side going UP from Target to Local IDE) -->
-  <path d="M 1016 456 L 1016 382 L 664 382" fill="none" stroke="none"/>
-  <path d="M 960 456 L 960 356 L 760 356 L 760 324" fill="none" stroke="none"/>
-  <rect x="760" y="348" width="332" height="68" rx="3" fill="#1A1D23" stroke="#2D5A36" stroke-width="1.1"/>
-  <text x="926" y="372" text-anchor="middle" font-size="12" font-weight="600" fill="#7EE787">Closed-Loop Feedback (via SSH / SMB)</text>
-  <text x="926" y="392" text-anchor="middle" font-size="11.2" fill="#B6BFC9">CSV hotspots · ETW traces · logs · metrics</text>
-  <text x="926" y="408" text-anchor="middle" font-size="10.9" fill="#8B949E">AI analyzes → proposes next tuning iteration</text>
+  <line x1="205" y1="660" x2="205" y2="686" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
 
-  <!-- Feedback vertical arrows -->
-  <line x1="926" y1="456" x2="926" y2="418" stroke="#3FB950" stroke-width="1.5" marker-end="url(#arr-green)"/>
-  <path d="M 926 348 L 926 336 L 444 336 L 444 306" fill="none" stroke="#3FB950" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-green)"/>
+  <rect x="57" y="688" width="296" height="88" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="205" y="716" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">CLI Profilers &amp; Disassembly</text>
+  <text x="205" y="738" text-anchor="middle" font-size="11.7" fill="#B6BFC9">Intel VTune CLI · AMD uProf CLI</text>
+  <text x="205" y="757" text-anchor="middle" font-size="11.7" fill="#B6BFC9">WPR/ETW + wpaexporter · dumpbin /disasm</text>
 
-  <!-- ===== BOTTOM: TARGET WINDOWS HOST ZONE ===== -->
-  <rect x="44" y="456" width="1072" height="278" rx="4" fill="#181B21" stroke="#505868" stroke-width="1.3" stroke-dasharray="6,3"/>
-  <text x="64" y="482" font-size="12.5" font-weight="600" fill="#EAECEF">Target Native Windows Host (Air-Gapped / Proxy-Less · Clean CPU · No Antigravity Server)</text>
+  <line x1="205" y1="776" x2="205" y2="802" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
 
-  <!-- Card 1: OpenSSH Server -->
-  <rect x="68" y="502" width="318" height="206" rx="2" fill="#1F2229" stroke="#3B5B8C" stroke-width="1.2"/>
-  <text x="227" y="532" text-anchor="middle" font-size="13.8" font-weight="600" fill="#79C0FF">1. Windows OpenSSH Server</text>
-  <line x1="88" y1="546" x2="366" y2="546" stroke="#2A2F3A" stroke-width="1"/>
-  <text x="88" y="572" font-size="11.8" fill="#B6BFC9">• Native sshd service (TCP :22)</text>
-  <text x="88" y="596" font-size="11.8" fill="#B6BFC9">• Admin keys: administrators_authorized_keys</text>
-  <text x="88" y="620" font-size="11.8" fill="#B6BFC9">• Strict icacls (Administrators + SYSTEM)</text>
-  <text x="88" y="644" font-size="11.8" fill="#B6BFC9">• DefaultShell = Windows PowerShell 5.1</text>
-  <text x="88" y="668" font-size="11.5" fill="#8B949E">• Protected from edits by agent rules</text>
-  <text x="88" y="692" font-size="11.3" fill="#7EE787">✓ Elevated High Mandatory Level verified</text>
+  <rect x="57" y="804" width="296" height="76" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="205" y="833" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">Pull Reports to Local Workspace</text>
+  <text x="205" y="855" text-anchor="middle" font-size="11.7" fill="#B6BFC9">.csv / .etl / logs → local AI analysis</text>
+  <text x="205" y="871" text-anchor="middle" font-size="11.1" fill="#8B949E">Open .etl locally in WPA — clean target CPU</text>
 
-  <!-- Arrow 1 -> 2 -->
-  <line x1="386" y1="605" x2="419" y2="605" stroke="#8B949E" stroke-width="1.4" marker-end="url(#arr)"/>
+  <!-- Closed-loop dashed return path -->
+  <path d="M 205 880 L 205 924 L 28 924 L 28 66 L 143 66" fill="none" stroke="#8B949E" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <rect x="43" y="912" width="146" height="24" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="116" y="928" text-anchor="middle" font-size="11.4" fill="#A6B0BD">Closed-loop iteration</text>
 
-  <!-- Card 2: CPU & Perf Tuning -->
-  <rect x="421" y="502" width="318" height="206" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
-  <text x="580" y="532" text-anchor="middle" font-size="13.8" font-weight="600" fill="#EAECEF">2. CPU &amp; Perf Tuning</text>
-  <line x1="441" y1="546" x2="719" y2="546" stroke="#2A2F3A" stroke-width="1"/>
-  <text x="441" y="572" font-size="11.8" fill="#B6BFC9">• Native local-SSD builds &amp; benchmarks</text>
-  <text x="441" y="596" font-size="11.8" fill="#B6BFC9">• Intel VTune CLI (hotspots → CSV)</text>
-  <text x="441" y="620" font-size="11.8" fill="#B6BFC9">• AMD uProf CLI (collect / report)</text>
-  <text x="441" y="644" font-size="11.8" fill="#B6BFC9">• Windows WPR/ETW + wpaexporter</text>
-  <text x="441" y="668" font-size="11.8" fill="#B6BFC9">• MSVC dumpbin /disasm &amp; /Qvec-report</text>
-  <text x="441" y="692" font-size="11.3" fill="#8B949E">Open .etl locally in WPA — zero CPU noise</text>
+  <!-- ===== CENTER COLUMN: SAFETY CHECK (cx = 570) ===== -->
+  <polygon points="570,584 722,650 570,716 418,650" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="570" y="637" text-anchor="middle" font-size="13.3" font-weight="600" fill="#EAECEF">High-Risk System Check</text>
+  <text x="570" y="658" text-anchor="middle" font-size="11.5" fill="#B6BFC9">Registry / Service / bcdedit?</text>
+  <text x="570" y="676" text-anchor="middle" font-size="11.1" fill="#8B949E">Touches sshd / :22 / RDP?</text>
 
-  <!-- Arrow 2 -> 3 -->
-  <line x1="739" y1="605" x2="772" y2="605" stroke="#8B949E" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="570" y1="716" x2="570" y2="750" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="498" y="721" width="144" height="22" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1"/>
+  <text x="570" y="736" text-anchor="middle" font-size="11.2" fill="#A6B0BD">Safe + Confirmed</text>
 
-  <!-- Card 3: OS & Software Tuning -->
-  <rect x="774" y="502" width="318" height="206" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
-  <text x="933" y="532" text-anchor="middle" font-size="13.8" font-weight="600" fill="#EAECEF">3. OS &amp; Software Tuning</text>
-  <line x1="794" y1="546" x2="1072" y2="546" stroke="#2A2F3A" stroke-width="1"/>
-  <text x="794" y="572" font-size="11.8" fill="#B6BFC9">• powercfg (Ultimate Perf / Core Parking)</text>
-  <text x="794" y="596" font-size="11.8" fill="#B6BFC9">• CPU affinity, priority &amp; NUMA binding</text>
-  <text x="794" y="620" font-size="11.8" fill="#B6BFC9">• Registry tweaks (reg export backup first)</text>
-  <text x="794" y="644" font-size="11.8" fill="#B6BFC9">• Services, scheduled tasks, Large Pages</text>
-  <text x="794" y="668" font-size="11.8" fill="#B6BFC9">• App configs (.ini/.json/.xml/.conf) &amp; logs</text>
-  <text x="794" y="692" font-size="11.3" fill="#E3B341">Use RDP only for pure-GUI / BIOS tasks</text>
+  <rect x="418" y="752" width="304" height="72" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="570" y="781" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">Backup First &amp; Apply</text>
+  <text x="570" y="803" text-anchor="middle" font-size="11.7" fill="#B6BFC9">Timestamped .bak copy · reg export</text>
+  <text x="570" y="818" text-anchor="middle" font-size="11.1" fill="#8B949E">Record rollback command before edits</text>
 
-  <!-- ===== SAFETY GUARDRAIL BAR ===== -->
-  <rect x="44" y="758" width="1072" height="84" rx="4" fill="#1D1A14" stroke="#6E5423" stroke-width="1.2"/>
-  <text x="66" y="786" font-size="12.8" font-weight="600" fill="#E3B341">Safety Guardrails (Enforced by .agents/rules/remote-win.md)</text>
-  <text x="66" y="810" font-size="11.8" fill="#D4C7A8">1. Always back up configs (.bak) &amp; registry keys (reg export) before edits   ·   2. Never stop/modify sshd, Firewall :22, primary NIC, or RDP (TermService)</text>
-  <text x="66" y="830" font-size="11.8" fill="#D4C7A8">3. Require user confirmation before high-risk OS changes (registry, disabling services, bcdedit, reboot)</text>
+  <rect x="418" y="850" width="304" height="118" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="570" y="875" text-anchor="middle" font-size="13" font-weight="600" fill="#C9D1D9">Hard Safety Guardrails</text>
+  <text x="570" y="898" text-anchor="middle" font-size="11.5" fill="#8B949E">1. Never stop/modify sshd or port 22</text>
+  <text x="570" y="917" text-anchor="middle" font-size="11.5" fill="#8B949E">2. Never drop primary NIC or RDP</text>
+  <text x="570" y="936" text-anchor="middle" font-size="11.5" fill="#8B949E">3. Confirm registry / service / reboot</text>
+  <text x="570" y="955" text-anchor="middle" font-size="11.5" fill="#8B949E">4. Keep target logs &amp; backups intact</text>
 
-  <!-- ===== FOOTER LEGEND ===== -->
-  <rect x="44" y="864" width="1072" height="82" rx="4" fill="#1A1D23" stroke="#2A2F3A" stroke-width="1"/>
-  <text x="66" y="891" font-size="12.5" font-weight="600" fill="#EAECEF">Legend &amp; Design Notes</text>
+  <!-- ===== RIGHT COLUMN: OS & SOFTWARE TUNING (cx = 935) ===== -->
+  <rect x="787" y="584" width="296" height="86" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="935" y="613" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">Windows OS &amp; Power Policy</text>
+  <text x="935" y="635" text-anchor="middle" font-size="11.7" fill="#B6BFC9">powercfg Ultimate Perf · Core Parking</text>
+  <text x="935" y="654" text-anchor="middle" font-size="11.7" fill="#B6BFC9">Services · Large Pages · Affinity / NUMA</text>
 
-  <line x1="66" y1="916" x2="104" y2="916" stroke="#58A6FF" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-  <text x="114" y="920" font-size="11.8" fill="#B6BFC9">SSH command plane / AI API (local proxy)</text>
+  <line x1="935" y1="670" x2="935" y2="696" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
 
-  <line x1="398" y1="916" x2="436" y2="916" stroke="#3FB950" stroke-width="1.6" stroke-dasharray="6,3" marker-end="url(#arr-green)"/>
-  <text x="446" y="920" font-size="11.8" fill="#B6BFC9">Optional SMB editing / feedback loop</text>
+  <rect x="787" y="698" width="296" height="86" rx="2" fill="#1F2229" stroke="#464D5B" stroke-width="1.2"/>
+  <text x="935" y="727" text-anchor="middle" font-size="13.5" font-weight="600" fill="#EAECEF">Installed Software Tuning</text>
+  <text x="935" y="749" text-anchor="middle" font-size="11.7" fill="#B6BFC9">Program Files / ProgramData configs</text>
+  <text x="935" y="768" text-anchor="middle" font-size="11.7" fill="#B6BFC9">Runtime flags · Service restart &amp; logs</text>
 
-  <line x1="700" y1="916" x2="738" y2="916" stroke="#8B949E" stroke-width="1.5" marker-end="url(#arr)"/>
-  <text x="748" y="920" font-size="11.8" fill="#B6BFC9">Local execution flow on target</text>
+  <line x1="935" y1="784" x2="935" y2="810" stroke="#8B949E" stroke-width="1.3" marker-end="url(#arr)"/>
 
-  <text x="66" y="938" font-size="11.2" fill="#8B949E">Why not Remote SSH / ATP? Antigravity Remote SSH requires 64-bit Linux (glibc 2.26+) and ATP relies on Linux-only mgraftcp (ptrace).</text>
+  <rect x="787" y="812" width="296" height="86" rx="2" fill="#1A1D23" stroke="#383E4A" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="935" y="840" text-anchor="middle" font-size="13" font-weight="600" fill="#C9D1D9">Manual Cooperation Boundary</text>
+  <text x="935" y="863" text-anchor="middle" font-size="11.6" fill="#8B949E">Pure GUI / Session 0 → RDP (mstsc)</text>
+  <text x="935" y="882" text-anchor="middle" font-size="11.6" fill="#8B949E">HT / C-States / XMP → BIOS / BMC</text>
+
+  <!-- Minimal footer -->
+  <text x="570" y="1012" text-anchor="middle" font-size="11.5" fill="#6E7681">antigravity-win-remote · Local AI + Elevated Windows OpenSSH · MIT License · Copyright © 2026 shw</text>
 </svg>
